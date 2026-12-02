@@ -3,7 +3,6 @@ using System.Text;
 using ChatServer;
 
 // Запуск:  dotnet run --project ChatServer            (порт 5555)
-//          dotnet run --project ChatServer -- 6000    (порт 6000)
 
 Console.OutputEncoding = Encoding.UTF8;
 
